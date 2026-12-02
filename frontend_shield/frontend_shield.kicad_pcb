@@ -92,7 +92,7 @@
 	(footprint "Package_DIP:DIP-8_W7.62mm"
 		(layer "F.Cu")
 		(uuid "0127546a-d105-4e26-aefb-108c68582c0e")
-		(at 108.08 77.92 90)
+		(at 108.08 93.62 90)
 		(descr "8-lead though-hole mounted DIP package, row spacing 7.62mm (300 mils)")
 		(tags "THT DIP DIL PDIP 2.54mm 7.62mm 300mil")
 		(property "Reference" "U3"
@@ -305,7 +305,7 @@
 			)
 		)
 		(point
-			(at 111.89 74.11)
+			(at 111.89 89.81)
 			(size 1.27)
 			(layer "F.Fab")
 			(uuid "64192c04-6b11-4e53-a229-89db24256064")
@@ -413,7 +413,7 @@
 	(footprint "Capacitor_THT:C_Rect_L4.0mm_W2.5mm_P2.50mm"
 		(layer "F.Cu")
 		(uuid "29b5789d-5018-44e9-823b-6de9e8b95076")
-		(at 114.85 97.4)
+		(at 114.85 120.75)
 		(descr "C, Rect series, Radial, pin pitch=2.50mm, length*width=4*2.5mm^2, Capacitor")
 		(tags "C Rect series Radial pin pitch 2.50mm length 4mm width 2.5mm Capacitor")
 		(property "Reference" "C3"
@@ -613,7 +613,7 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "36dd3565-00bf-4ea4-89cc-87eb37cecc11")
-		(at 89.98 60.8)
+		(at 89.98 76.5)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R6"
@@ -1083,7 +1083,7 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "3ab294c1-6ce8-45a8-b86a-39f43bb5819f")
-		(at 82.48 109.4)
+		(at 82.48 132.75)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R18"
@@ -1303,7 +1303,7 @@
 	(footprint "Capacitor_THT:C_Rect_L4.0mm_W2.5mm_P2.50mm"
 		(layer "F.Cu")
 		(uuid "42dc444d-786b-42d4-82fd-85a28c460f85")
-		(at 103.05 95)
+		(at 103.05 118.35)
 		(descr "C, Rect series, Radial, pin pitch=2.50mm, length*width=4*2.5mm^2, Capacitor")
 		(tags "C Rect series Radial pin pitch 2.50mm length 4mm width 2.5mm Capacitor")
 		(property "Reference" "C5"
@@ -1503,7 +1503,7 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "477c5107-8cb1-4d02-b361-4d9ea930e973")
-		(at 114.78 60.8)
+		(at 114.78 76.5)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R10"
@@ -1723,7 +1723,7 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "4e71ba05-d5bd-4ffc-bcf5-1c9a39d6e6ff")
-		(at 82.48 93.2)
+		(at 82.48 116.55)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R14"
@@ -1943,7 +1943,7 @@
 	(footprint "comm_lib:22053041"
 		(layer "F.Cu")
 		(uuid "50b78806-ba1b-4323-ae17-122f43dcaa7c")
-		(at 122.61 52.075)
+		(at 122.61 67.775)
 		(descr "22-05-3041")
 		(tags "Connector")
 		(property "Reference" "U7"
@@ -2193,7 +2193,7 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "52792efb-bccf-4fb1-a10e-c245816478b6")
-		(at 102.18 56.775)
+		(at 102.18 72.475)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R7"
@@ -2413,7 +2413,7 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "586152e1-275e-43cc-93cb-6279a0e0afc6")
-		(at 89.98 56.75)
+		(at 89.98 72.45)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R5"
@@ -2633,7 +2633,7 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "603736fa-deee-404e-b9c4-8c744c95c8c2")
-		(at 114.78 56.75)
+		(at 114.78 72.45)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R9"
@@ -2853,7 +2853,7 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "60ee0caa-42e9-4891-a50a-a4c67ae5012e")
-		(at 77.78 56.75)
+		(at 77.78 72.45)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R3"
@@ -3073,7 +3073,7 @@
 	(footprint "Capacitor_THT:C_Rect_L4.0mm_W2.5mm_P2.50mm"
 		(layer "F.Cu")
 		(uuid "67b495a1-6344-4e58-bb47-93dea8883f3d")
-		(at 114.85 101.45)
+		(at 114.85 124.8)
 		(descr "C, Rect series, Radial, pin pitch=2.50mm, length*width=4*2.5mm^2, Capacitor")
 		(tags "C Rect series Radial pin pitch 2.50mm length 4mm width 2.5mm Capacitor")
 		(property "Reference" "C4"
@@ -3273,7 +3273,7 @@
 	(footprint "comm_lib:22053041"
 		(layer "F.Cu")
 		(uuid "6e91f906-d4c1-4647-ad8f-566382deffee")
-		(at 134.9 52.075)
+		(at 134.9 67.775)
 		(descr "22-05-3041")
 		(tags "Connector")
 		(property "Reference" "U8"
@@ -3523,7 +3523,7 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "6ed0cb37-4c48-4ca3-80f4-081024bc98f7")
-		(at 64.965 56.75)
+		(at 64.965 72.45)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R1"
@@ -3743,7 +3743,7 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "7479dbac-cc58-4ca3-a9b7-a2348f3a80fa")
-		(at 126.87 56.75)
+		(at 126.87 72.45)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R11"
@@ -3963,7 +3963,7 @@
 	(footprint "Capacitor_THT:C_Rect_L4.0mm_W2.5mm_P2.50mm"
 		(layer "F.Cu")
 		(uuid "75e946ea-4292-42cf-9a37-771d2239b95c")
-		(at 114.85 93.35)
+		(at 114.85 116.7)
 		(descr "C, Rect series, Radial, pin pitch=2.50mm, length*width=4*2.5mm^2, Capacitor")
 		(tags "C Rect series Radial pin pitch 2.50mm length 4mm width 2.5mm Capacitor")
 		(property "Reference" "C2"
@@ -4163,7 +4163,7 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "7d98673a-ec3d-453d-8356-1114cc7c8f5a")
-		(at 82.48 117.5)
+		(at 82.48 140.85)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R20"
@@ -4383,7 +4383,7 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "8116bf9e-86c6-4cb8-8e95-5a9bb68eb8a2")
-		(at 82.48 113.45)
+		(at 82.48 136.8)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R19"
@@ -4603,7 +4603,7 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "8ac70c9c-b890-466e-9c1d-3f89e17ff27d")
-		(at 82.48 105.35)
+		(at 82.48 128.7)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R17"
@@ -4823,7 +4823,7 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "8f561612-9f6c-4767-8168-fe2207d294e7")
-		(at 82.48 97.25)
+		(at 82.48 120.6)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R15"
@@ -5043,7 +5043,7 @@
 	(footprint "comm_lib:22053041"
 		(layer "F.Cu")
 		(uuid "a415c84e-4af1-4b70-a78a-612d367d7033")
-		(at 85.99 52.075)
+		(at 85.99 67.775)
 		(descr "22-05-3041")
 		(tags "Connector")
 		(property "Reference" "U4"
@@ -5543,7 +5543,7 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "aa8d50e5-887f-40c6-8aec-289147f74ea0")
-		(at 64.965 60.8)
+		(at 64.965 76.5)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R2"
@@ -6013,7 +6013,7 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "b5c81031-27c9-4e21-9eee-c2edb218ed1e")
-		(at 77.78 60.8)
+		(at 77.78 76.5)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R4"
@@ -6233,7 +6233,7 @@
 	(footprint "comm_lib:22053041"
 		(layer "F.Cu")
 		(uuid "b84bd468-e052-465e-9eb9-890b6ada6ebf")
-		(at 110.37 52.1)
+		(at 110.37 67.8)
 		(descr "22-05-3041")
 		(tags "Connector")
 		(property "Reference" "U6"
@@ -6483,7 +6483,7 @@
 	(footprint "comm_lib:22053041"
 		(layer "F.Cu")
 		(uuid "c63bae50-d730-4968-a4a2-c15459b9b0ec")
-		(at 73.83 52.075)
+		(at 73.83 67.775)
 		(descr "22-05-3041")
 		(tags "Connector")
 		(property "Reference" "U2"
@@ -6733,7 +6733,7 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "ce14b371-46f0-40a9-8db4-f2c62e434db2")
-		(at 82.48 101.3)
+		(at 82.48 124.65)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R16"
@@ -6953,7 +6953,7 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "d53f5439-1add-4174-81d3-f152149eaba4")
-		(at 102.18 60.825)
+		(at 102.18 76.525)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R8"
@@ -7175,7 +7175,7 @@
 		(uuid "d7d92d7c-e355-4a43-ae1a-7c49cf208251")
 		(at 100 100)
 		(property "Reference" "U1"
-			(at 0 -0.5 0)
+			(at 0 22.85 0)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "2c0986d8-fa79-48e7-8fa8-29b0a8db3ab7")
@@ -7187,7 +7187,7 @@
 			)
 		)
 		(property "Value" "NUCLEO-F401RE"
-			(at 0 1 0)
+			(at 0 24.35 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "5fb7ae07-e0ae-47d5-9703-eb6f9c9e6181")
@@ -7255,7 +7255,7 @@
 			(uuid "37cc1a32-39ab-43ee-a5ed-1d01ec817f4e")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 2.5 0)
+			(at 0 25.85 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "1a809b42-5399-41e7-a39f-ec94ffc59829")
@@ -8107,7 +8107,7 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "db4d0e86-9cea-46c9-b562-bb2b94556dab")
-		(at 82.48 89.15)
+		(at 82.48 112.5)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R13"
@@ -8327,7 +8327,7 @@
 	(footprint "Capacitor_THT:C_Rect_L4.0mm_W2.5mm_P2.50mm"
 		(layer "F.Cu")
 		(uuid "e46b861f-ac89-4a61-9048-7984ed463690")
-		(at 114.85 89.3)
+		(at 114.85 112.65)
 		(descr "C, Rect series, Radial, pin pitch=2.50mm, length*width=4*2.5mm^2, Capacitor")
 		(tags "C Rect series Radial pin pitch 2.50mm length 4mm width 2.5mm Capacitor")
 		(property "Reference" "C1"
@@ -8527,7 +8527,7 @@
 	(footprint "Package_DIP:DIP-16_W7.62mm"
 		(layer "F.Cu")
 		(uuid "e687ac13-122f-431f-8d77-9433da0594e1")
-		(at 72.66 78.3 90)
+		(at 72.66 94 90)
 		(descr "16-lead though-hole mounted DIP package, row spacing 7.62mm (300 mils)")
 		(tags "THT DIP DIL PDIP 2.54mm 7.62mm 300mil")
 		(property "Reference" "U12"
@@ -8734,7 +8734,7 @@
 			)
 		)
 		(point
-			(at 81.55 74.49)
+			(at 81.55 90.19)
 			(size 1.27)
 			(layer "F.Fab")
 			(uuid "5f7ec00d-98e5-4e2b-b792-f129ee6fa52c")
@@ -8932,7 +8932,7 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "e903430a-3bb3-4bf6-8bff-f5b6b4479492")
-		(at 126.87 60.8)
+		(at 126.87 76.5)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R12"
@@ -9152,7 +9152,7 @@
 	(footprint "Capacitor_THT:C_Rect_L4.0mm_W2.5mm_P2.50mm"
 		(layer "F.Cu")
 		(uuid "e9b9c018-b0ec-4c95-921a-07a400112f41")
-		(at 103.05 99.05)
+		(at 103.05 122.4)
 		(descr "C, Rect series, Radial, pin pitch=2.50mm, length*width=4*2.5mm^2, Capacitor")
 		(tags "C Rect series Radial pin pitch 2.50mm length 4mm width 2.5mm Capacitor")
 		(property "Reference" "C6"
@@ -9352,7 +9352,7 @@
 	(footprint "comm_lib:22053041"
 		(layer "F.Cu")
 		(uuid "fa5790ff-c5ef-4ef0-bbba-61bfd08a21e8")
-		(at 98.13 52.075)
+		(at 98.13 67.775)
 		(descr "22-05-3041")
 		(tags "Connector")
 		(property "Reference" "U5"
@@ -9850,7 +9850,7 @@
 		)
 	)
 	(gr_rect
-		(start 58.8 35.1)
+		(start 58.8 53.4)
 		(end 139.8 172)
 		(stroke
 			(width 0.05)

@@ -663,7 +663,7 @@
         "uuid": "c1dc5c34-8f0a-4386-b902-7e89daf5b8a9"
       }
     ],
-    "used_designators": "D1,U1,#PWR1-2,H1-2",
+    "used_designators": "D1,U1-6,#PWR1-2,H1-2",
     "variants": []
   },
   "sheets": [
