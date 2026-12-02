@@ -1,0 +1,230 @@
+(footprint "22053041"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "22-05-3041")
+	(tags "Connector")
+	(property "Reference" "J**"
+		(at -3.81 -5.214 0)
+		(layer "F.SilkS")
+		(uuid "ca8545f3-0c54-4102-a34b-089fb682b55e")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "22053041"
+		(at -3.81 -5.214 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "4a437638-0e95-4885-9d7b-61e38c1e2ad2")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b2fb175b-3f2d-4035-88cf-34db38fe09cb")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "210e7c5a-aee2-406e-8d69-43d66af833b4")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -8.89 -11.23)
+		(end 1.27 -11.23)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0282fcb3-836a-4148-84d7-1abef4910c4c")
+	)
+	(fp_line
+		(start -8.89 -3.05)
+		(end -8.89 -11.23)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "57923c1d-c684-46b3-b5f9-9daa72494526")
+	)
+	(fp_line
+		(start 1.27 -11.23)
+		(end 1.27 -3.05)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d689635c-509d-4a9b-8152-62ec93172779")
+	)
+	(fp_line
+		(start 1.27 -3.05)
+		(end -8.89 -3.05)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "88c4cf82-f635-457c-95bf-3d7243319da0")
+	)
+	(fp_line
+		(start -9.89 -12.23)
+		(end 2.27 -12.23)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e82112df-bf7a-42b3-9734-b0511607bd25")
+	)
+	(fp_line
+		(start -9.89 1.803)
+		(end -9.89 -12.23)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e31905af-7191-4553-8a19-fd5b347a01b0")
+	)
+	(fp_line
+		(start 2.27 -12.23)
+		(end 2.27 1.803)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "51fa61ad-6fd1-43d9-b0ca-37883664b24d")
+	)
+	(fp_line
+		(start 2.27 1.803)
+		(end -9.89 1.803)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "553e7e0f-ad2f-4a64-a212-57c56d2f3ff9")
+	)
+	(fp_line
+		(start -8.89 -11.23)
+		(end 1.27 -11.23)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "527af514-deec-4316-8cee-5824cbafa5b9")
+	)
+	(fp_line
+		(start -8.89 -3.05)
+		(end -8.89 -11.23)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "95b47e25-3f52-47c4-9724-b8c045395bff")
+	)
+	(fp_line
+		(start 1.27 -11.23)
+		(end 1.27 -3.05)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "717b28d5-d9c7-480d-95c8-3fa75d22b124")
+	)
+	(fp_line
+		(start 1.27 -3.05)
+		(end -8.89 -3.05)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5e12b0f8-071b-41c4-96d0-ebcc6447ee08")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -3.81 -5.214 0)
+		(layer "F.Fab")
+		(uuid "0067e171-4b48-4dec-9bed-7db06833ca0b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 1.605 1.605)
+		(drill 1.07)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "0fa33ae5-b6c7-4954-9b8e-e3a1d4d68b05")
+	)
+	(pad "2" thru_hole circle
+		(at -2.54 0)
+		(size 1.6 1.6)
+		(drill 1.07)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "6c976a81-e419-432b-9bf8-d870594d5641")
+	)
+	(pad "3" thru_hole circle
+		(at -5.08 0)
+		(size 1.6 1.6)
+		(drill 1.07)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "41babffc-dc29-4e40-91bc-84a86942bfd2")
+	)
+	(pad "4" thru_hole circle
+		(at -7.62 0)
+		(size 1.6 1.6)
+		(drill 1.07)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "75e656b3-9446-4192-88cc-09e5444c3323")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/local_lib.3dshapes/22-05-3041.stp"
+		(offset
+			(xyz -3.799999895 4.36999982 3.069999887)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -180 0 -180)
+		)
+	)
+)

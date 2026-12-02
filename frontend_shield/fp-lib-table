@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "comm_lib") (type "KiCad") (uri "/Users/kelvin-zhao/Development/projects_2026/20271113_uom_esp_pcb/comm_lib/comm_lib.pretty") (options "") (descr ""))
+)
